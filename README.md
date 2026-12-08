@@ -2,7 +2,7 @@
 
 [![hacs_badge](https://img.shields.io/badge/HACS-Custom-orange.svg)](https://github.com/custom-components/hacs)
 
-Home Assistant 自定义集成，用于监控龙泉水务（天长）有限公司的用水数据。
+Home Assistant 自定义集成，用于监控龙泉水务有限公司的用水数据。
 
 ## 功能特性
 
@@ -37,7 +37,7 @@ Home Assistant 自定义集成，用于监控龙泉水务（天长）有限公�
 2. 点击右下角的 **"+ 添加集成"**
 3. 搜索 **"龙泉水务"**
 4. 按照提示输入账号信息
-   - 客户编号（例如：0101093824）
+   - 客户编号（例如：01010*****）
    - 密码（如有）
 
 ## 传感器
@@ -63,7 +63,7 @@ Home Assistant 自定义集成，用于监控龙泉水务（天长）有限公�
 每个传感器都包含丰富的额外属性，例如：
 
 - **水费卡片数据传感器** 包含：
-  - `daylist` - 每日用水详细记录
+  
   - `monthlist` - 每月用水统计
   - `yearlist` - 每年用水统计
   
